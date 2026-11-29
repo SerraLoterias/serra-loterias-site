@@ -1,66 +1,8 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "29/11/2026 04:54",
-  "quantidade": 7,
+  "atualizado_em": "29/11/2026 13:35",
+  "quantidade": 5,
   "boloes": [
-    {
-      "id": "01a21c93-ea34-7194-99eb-250ee9268249",
-      "modalidade": "Mega-Sena",
-      "concurso": 3092,
-      "premio_estimado": null,
-      "descricao": "9 números • 1 jogo",
-      "quantidade_jogos": 1,
-      "quantidade_numeros": 9,
-      "valor_cota": "R$ 56,69",
-      "disponibilidade": "7 de 12 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 12,
-        "disponiveis": 7,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 10,
-        "fisicas": 2,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 42,
-        "cota_com_tarifa": 56.69,
-        "tarifa_servico": 14.69,
-        "valor_bolao": 504,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 1,
-        "numeros": 9,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              2,
-              9,
-              13,
-              16,
-              17,
-              24,
-              29,
-              55,
-              57
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
       "modalidade": "Mega-Sena",
@@ -637,65 +579,6 @@
               42,
               48,
               57
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a20a53-d0aa-7056-93a6-411c3f68a1d2",
-      "modalidade": "Quina",
-      "concurso": 7173,
-      "premio_estimado": null,
-      "descricao": "10 números • 1 jogo",
-      "quantidade_jogos": 1,
-      "quantidade_numeros": 10,
-      "valor_cota": "R$ 34,02",
-      "disponibilidade": "7 de 25 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 25,
-        "disponiveis": 7,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 25,
-        "fisicas": 0,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 25.2,
-        "cota_com_tarifa": 34.02,
-        "tarifa_servico": 8.82,
-        "valor_bolao": 630,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 1,
-        "numeros": 10,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              3,
-              10,
-              20,
-              23,
-              24,
-              50,
-              52,
-              57,
-              58,
-              77
             ],
             "indicadorSurpresinha": true
           }
