@@ -1,6 +1,6 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "30/11/2026 06:57",
+  "atualizado_em": "30/11/2026 20:28",
   "quantidade": 11,
   "resultados": [
     {
@@ -211,117 +211,117 @@
     {
       "modalidade": "Loteca",
       "endpoint": "loteca",
-      "concurso": 1284,
-      "data": "23/11/2026",
+      "concurso": 1285,
+      "data": "30/11/2026",
       "dezenas": [],
       "jogos_loteca": [
         {
           "jogo": 1,
           "equipe1": "PALMEIRAS",
           "gols1": 1,
-          "equipe2": "FLAMENGO",
-          "gols2": 1
+          "equipe2": "ESTUDIANTES",
+          "gols2": 0
         },
         {
           "jogo": 2,
-          "equipe1": "ATHLETICO",
-          "gols1": 4,
-          "equipe2": "REMO",
+          "equipe1": "REAL MADRID",
+          "gols1": 1,
+          "equipe2": "DEPORTIVO ALAVES",
           "gols2": 2
         },
         {
           "jogo": 3,
-          "equipe1": "BAHIA",
-          "gols1": 0,
-          "equipe2": "CORITIBA",
-          "gols2": 1
+          "equipe1": "BOTAFOGO",
+          "gols1": 1,
+          "equipe2": "BAHIA",
+          "gols2": 2
         },
         {
           "jogo": 4,
-          "equipe1": "ATLETICO",
-          "gols1": 0,
-          "equipe2": "BOCA JUNIORS",
-          "gols2": 2
-        },
-        {
-          "jogo": 5,
-          "equipe1": "CHAPECOENSE",
+          "equipe1": "EVERTON",
           "gols1": 1,
-          "equipe2": "CRUZEIRO",
-          "gols2": 2
-        },
-        {
-          "jogo": 6,
-          "equipe1": "REAL MADRID",
-          "gols1": 2,
-          "equipe2": "CELTA DE VIGO",
+          "equipe2": "LIVERPOOL",
           "gols2": 1
         },
         {
-          "jogo": 7,
-          "equipe1": "JUVENTUS",
-          "gols1": 4,
-          "equipe2": "VENEZIA",
-          "gols2": 0
-        },
-        {
-          "jogo": 8,
-          "equipe1": "BARCELONA",
-          "gols1": 3,
+          "jogo": 5,
+          "equipe1": "CELTA DE VIGO",
+          "gols1": 1,
           "equipe2": "VILLARREAL",
           "gols2": 2
         },
         {
+          "jogo": 6,
+          "equipe1": "VALENCIA CLUB",
+          "gols1": 1,
+          "equipe2": "OSASUNA",
+          "gols2": 1
+        },
+        {
+          "jogo": 7,
+          "equipe1": "CORITIBA",
+          "gols1": 2,
+          "equipe2": "FLAMENGO",
+          "gols2": 2
+        },
+        {
+          "jogo": 8,
+          "equipe1": "VITORIA",
+          "gols1": 2,
+          "equipe2": "SANTOS",
+          "gols2": 3
+        },
+        {
           "jogo": 9,
-          "equipe1": "LIVERPOOL",
-          "gols1": 4,
-          "equipe2": "MANCHESTER UNITED",
-          "gols2": 0
+          "equipe1": "ARSENAL",
+          "gols1": 2,
+          "equipe2": "MANCHESTER CITY",
+          "gols2": 2
         },
         {
           "jogo": 10,
-          "equipe1": "FLUMINENSE",
-          "gols1": 1,
-          "equipe2": "MIRASSOL",
-          "gols2": 0
+          "equipe1": "CORINTHIANS",
+          "gols1": 3,
+          "equipe2": "GREMIO",
+          "gols2": 1
         },
         {
           "jogo": 11,
-          "equipe1": "BRAGANTINO",
-          "gols1": 1,
-          "equipe2": "VASCO DA GAMA",
+          "equipe1": "MIRASSOL",
+          "gols1": 3,
+          "equipe2": "ATHLETICO",
           "gols2": 0
         },
         {
           "jogo": 12,
-          "equipe1": "OSASUNA",
+          "equipe1": "INTERNACIONAL",
           "gols1": 1,
-          "equipe2": "MALAGA",
+          "equipe2": "BRAGANTINO",
           "gols2": 0
         },
         {
           "jogo": 13,
-          "equipe1": "ATALANTA BERGAMAS",
-          "gols1": 4,
-          "equipe2": "INTER DE MILAO",
-          "gols2": 4
+          "equipe1": "ATLETICO",
+          "gols1": 0,
+          "equipe2": "VASCO DA GAMA",
+          "gols2": 2
         },
         {
           "jogo": 14,
-          "equipe1": "GETAFE",
-          "gols1": 0,
-          "equipe2": "ATLETICO MADRID",
-          "gols2": 3
+          "equipe1": "REAL SOCIEDAD",
+          "gols1": 2,
+          "equipe2": "SEVILLA",
+          "gols2": 4
         }
       ],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 0,
-      "valor_arrecadado": 6403104,
+      "valor_arrecadado": 3650212,
       "proximo_concurso": null,
-      "data_proximo_concurso": "30/11/2026",
-      "valor_estimado_proximo_concurso": 1000000
+      "data_proximo_concurso": "07/12/2026",
+      "valor_estimado_proximo_concurso": 2500000
     },
     {
       "modalidade": "Dia de Sorte",
