@@ -1,52 +1,52 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "06/12/2026 04:48",
+  "atualizado_em": "06/12/2026 14:15",
   "quantidade": 11,
   "resultados": [
     {
       "modalidade": "Mega-Sena",
       "endpoint": "megasena",
-      "concurso": 3094,
-      "data": "03/12/2026",
+      "concurso": 3095,
+      "data": "06/12/2026",
       "dezenas": [
-        "53",
-        "09",
-        "17",
-        "22",
-        "01",
-        "28"
+        "47",
+        "60",
+        "36",
+        "46",
+        "33",
+        "44"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
-      "acumulado": 1,
-      "valor_arrecadado": 65006334,
+      "acumulado": 0,
+      "valor_arrecadado": 85405572,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
-      "valor_estimado_proximo_concurso": 130000000
+      "data_proximo_concurso": "08/12/2026",
+      "valor_estimado_proximo_concurso": 3500000
     },
     {
       "modalidade": "Quina",
       "endpoint": "quina",
-      "concurso": 7178,
-      "data": "04/12/2026",
+      "concurso": 7179,
+      "data": "06/12/2026",
       "dezenas": [
+        "19",
+        "68",
+        "35",
         "20",
-        "23",
-        "48",
-        "26",
-        "79"
+        "16"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 7287516,
+      "valor_arrecadado": 8574528,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
-      "valor_estimado_proximo_concurso": 4200000
+      "data_proximo_concurso": "07/12/2026",
+      "valor_estimado_proximo_concurso": 5200000
     },
     {
       "modalidade": "Mais Milionária",
@@ -77,33 +77,33 @@
     {
       "modalidade": "Lotofácil",
       "endpoint": "lotofacil",
-      "concurso": 3846,
-      "data": "04/12/2026",
+      "concurso": 3847,
+      "data": "06/12/2026",
       "dezenas": [
-        "22",
-        "01",
-        "10",
-        "06",
-        "24",
+        "18",
+        "14",
         "23",
-        "08",
-        "20",
-        "21",
-        "15",
-        "02",
-        "12",
+        "24",
         "11",
+        "02",
+        "08",
         "17",
-        "16"
+        "20",
+        "16",
+        "15",
+        "09",
+        "05",
+        "13",
+        "01"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 0,
-      "valor_arrecadado": 35572397,
+      "valor_arrecadado": 21653817.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
+      "data_proximo_concurso": "07/12/2026",
       "valor_estimado_proximo_concurso": 2000000
     },
     {
@@ -146,26 +146,26 @@
     {
       "modalidade": "Timemania",
       "endpoint": "timemania",
-      "concurso": 2476,
-      "data": "03/12/2026",
+      "concurso": 2477,
+      "data": "06/12/2026",
       "dezenas": [
-        "59",
-        "06",
-        "25",
-        "53",
-        "34",
-        "69",
-        "29"
+        "29",
+        "20",
+        "46",
+        "16",
+        "39",
+        "42",
+        "28"
       ],
       "jogos_loteca": [],
-      "time_coracao": "AMERICA /MG",
+      "time_coracao": "CUIABA /MT",
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 3676578.5,
+      "valor_arrecadado": 3909843,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
-      "valor_estimado_proximo_concurso": 33000000
+      "data_proximo_concurso": "08/12/2026",
+      "valor_estimado_proximo_concurso": 33500000
     },
     {
       "modalidade": "Dupla Sena",
@@ -189,14 +189,14 @@
     {
       "modalidade": "Federal",
       "endpoint": "federal",
-      "concurso": 6122,
-      "data": "02/12/2026",
+      "concurso": 6123,
+      "data": "06/12/2026",
       "dezenas": [
-        "059034",
-        "013010",
-        "009991",
-        "059398",
-        "078711"
+        "042046",
+        "006564",
+        "053708",
+        "018061",
+        "000530"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
@@ -205,7 +205,7 @@
       "acumulado": 0,
       "valor_arrecadado": 0,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
+      "data_proximo_concurso": "09/12/2026",
       "valor_estimado_proximo_concurso": 500000
     },
     {
@@ -326,26 +326,26 @@
     {
       "modalidade": "Dia de Sorte",
       "endpoint": "diadesorte",
-      "concurso": 1364,
-      "data": "04/12/2026",
+      "concurso": 1365,
+      "data": "06/12/2026",
       "dezenas": [
-        "30",
-        "04",
+        "20",
+        "24",
         "02",
-        "26",
-        "09",
-        "05",
-        "13"
+        "22",
+        "28",
+        "21",
+        "19"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": "Dezembro",
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 2114275,
+      "valor_arrecadado": 2552025,
       "proximo_concurso": null,
-      "data_proximo_concurso": "06/12/2026",
-      "valor_estimado_proximo_concurso": 2000000
+      "data_proximo_concurso": "07/12/2026",
+      "valor_estimado_proximo_concurso": 2400000
     },
     {
       "modalidade": "Super Sete",
