@@ -1,67 +1,8 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "06/12/2026 04:20",
-  "quantidade": 10,
+  "atualizado_em": "06/12/2026 13:27",
+  "quantidade": 9,
   "boloes": [
-    {
-      "id": "01a240a3-6a60-7396-a5fc-fc56cda2c01c",
-      "modalidade": "Mega-Sena",
-      "concurso": 3095,
-      "premio_estimado": null,
-      "descricao": "10 números • 1 jogo",
-      "quantidade_jogos": 1,
-      "quantidade_numeros": 10,
-      "valor_cota": "R$ 170,10",
-      "disponibilidade": "5 de 10 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 10,
-        "disponiveis": 5,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 9,
-        "fisicas": 1,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 126,
-        "cota_com_tarifa": 170.1,
-        "tarifa_servico": 44.1,
-        "valor_bolao": 1260,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 1,
-        "numeros": 10,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              6,
-              8,
-              9,
-              10,
-              23,
-              37,
-              38,
-              48,
-              49,
-              57
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
       "modalidade": "Mega-Sena",
@@ -605,7 +546,7 @@
       "quantidade_jogos": 3,
       "quantidade_numeros": 11,
       "valor_cota": "R$ 10,22",
-      "disponibilidade": "6 de 19 cotas disponíveis",
+      "disponibilidade": "5 de 19 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -615,7 +556,7 @@
       },
       "cotas": {
         "total": 19,
-        "disponiveis": 6,
+        "disponiveis": 5,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
