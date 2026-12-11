@@ -1,52 +1,52 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "10/12/2026 06:47",
+  "atualizado_em": "11/12/2026 00:37",
   "quantidade": 11,
   "resultados": [
     {
       "modalidade": "Mega-Sena",
       "endpoint": "megasena",
-      "concurso": 3096,
-      "data": "08/12/2026",
+      "concurso": 3097,
+      "data": "10/12/2026",
       "dezenas": [
-        "36",
-        "59",
-        "53",
-        "30",
-        "28",
-        "44"
+        "12",
+        "08",
+        "60",
+        "33",
+        "37",
+        "39"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 24809064,
+      "valor_arrecadado": 28946130,
       "proximo_concurso": null,
-      "data_proximo_concurso": "10/12/2026",
-      "valor_estimado_proximo_concurso": 7000000
+      "data_proximo_concurso": "13/12/2026",
+      "valor_estimado_proximo_concurso": 12000000
     },
     {
       "modalidade": "Quina",
       "endpoint": "quina",
-      "concurso": 7182,
-      "data": "09/12/2026",
+      "concurso": 7183,
+      "data": "10/12/2026",
       "dezenas": [
-        "06",
-        "02",
-        "29",
-        "16",
-        "18"
+        "50",
+        "71",
+        "40",
+        "35",
+        "24"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 8904891,
+      "valor_arrecadado": 9535689,
       "proximo_concurso": null,
-      "data_proximo_concurso": "10/12/2026",
-      "valor_estimado_proximo_concurso": 8000000
+      "data_proximo_concurso": "11/12/2026",
+      "valor_estimado_proximo_concurso": 9200000
     },
     {
       "modalidade": "Mais Milionária",
@@ -77,34 +77,34 @@
     {
       "modalidade": "Lotofácil",
       "endpoint": "lotofacil",
-      "concurso": 3850,
-      "data": "09/12/2026",
+      "concurso": 3851,
+      "data": "10/12/2026",
       "dezenas": [
-        "19",
-        "16",
+        "11",
+        "21",
+        "22",
+        "05",
+        "18",
         "24",
-        "04",
-        "01",
-        "13",
-        "15",
         "08",
-        "12",
-        "07",
-        "14",
+        "16",
+        "10",
         "20",
-        "17",
-        "09",
-        "05"
+        "14",
+        "23",
+        "19",
+        "13",
+        "01"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
-      "acumulado": 0,
-      "valor_arrecadado": 38087906.5,
+      "acumulado": 1,
+      "valor_arrecadado": 19807245.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "10/12/2026",
-      "valor_estimado_proximo_concurso": 2000000
+      "data_proximo_concurso": "11/12/2026",
+      "valor_estimado_proximo_concurso": 5000000
     },
     {
       "modalidade": "Lotomania",
@@ -146,26 +146,26 @@
     {
       "modalidade": "Timemania",
       "endpoint": "timemania",
-      "concurso": 2478,
-      "data": "08/12/2026",
+      "concurso": 2479,
+      "data": "10/12/2026",
       "dezenas": [
-        "23",
         "49",
-        "59",
-        "62",
-        "05",
-        "71",
-        "64"
+        "08",
+        "14",
+        "35",
+        "09",
+        "01",
+        "65"
       ],
       "jogos_loteca": [],
-      "time_coracao": "MANAUS /AM",
+      "time_coracao": "AMERICA /RN",
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 4182671.5,
+      "valor_arrecadado": 4161993.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "10/12/2026",
-      "valor_estimado_proximo_concurso": 34500000
+      "data_proximo_concurso": "13/12/2026",
+      "valor_estimado_proximo_concurso": 35500000
     },
     {
       "modalidade": "Dupla Sena",
@@ -211,141 +211,141 @@
     {
       "modalidade": "Loteca",
       "endpoint": "loteca",
-      "concurso": 1287,
-      "data": "07/12/2026",
+      "concurso": 1288,
+      "data": "10/12/2026",
       "dezenas": [],
       "jogos_loteca": [
         {
           "jogo": 1,
-          "equipe1": "GREMIO",
-          "gols1": 1,
-          "equipe2": "PALMEIRAS",
-          "gols2": 2
+          "equipe1": "PALMEIRAS",
+          "gols1": 2,
+          "equipe2": "TOLUCA",
+          "gols2": 1
         },
         {
           "jogo": 2,
-          "equipe1": "BRENTFORD",
+          "equipe1": "VIKING",
+          "gols1": 3,
+          "equipe2": "FEYENOORD",
+          "gols2": 2
+        },
+        {
+          "jogo": 3,
+          "equipe1": "ROMA",
+          "gols1": 0,
+          "equipe2": "SPORTING PORTUGAL",
+          "gols2": 0
+        },
+        {
+          "jogo": 4,
+          "equipe1": "ASTON VILLA",
           "gols1": 1,
+          "equipe2": "PSG",
+          "gols2": 1
+        },
+        {
+          "jogo": 5,
+          "equipe1": "BARCELONA",
+          "gols1": 2,
           "equipe2": "MANCHESTER CITY",
           "gols2": 1
         },
         {
-          "jogo": 3,
-          "equipe1": "BARCELONA",
-          "gols1": 4,
-          "equipe2": "CELTA DE VIGO",
-          "gols2": 1
-        },
-        {
-          "jogo": 4,
-          "equipe1": "GENOA",
-          "gols1": 2,
-          "equipe2": "TORINO",
-          "gols2": 2
-        },
-        {
-          "jogo": 5,
-          "equipe1": "OSASUNA",
-          "gols1": 2,
-          "equipe2": "ELCHE FC",
-          "gols2": 0
-        },
-        {
           "jogo": 6,
-          "equipe1": "EVERTON",
-          "gols1": 2,
-          "equipe2": "FULHAM",
-          "gols2": 2
+          "equipe1": "BAYERN DE MUNIQUE",
+          "gols1": 3,
+          "equipe2": "SLAVIA PRAGA/CZE",
+          "gols2": 5
         },
         {
           "jogo": 7,
-          "equipe1": "NEW CASTLE",
-          "gols1": 0,
-          "equipe2": "SUNDERLAND",
+          "equipe1": "MANCHESTER UNITED",
+          "gols1": 1,
+          "equipe2": "RB LEIPZIG",
           "gols2": 1
         },
         {
           "jogo": 8,
-          "equipe1": "LAZIO",
+          "equipe1": "NAPOLI",
           "gols1": 2,
-          "equipe2": "ATALANTA BERGAMAS",
-          "gols2": 2
+          "equipe2": "CLUB BRUGGE",
+          "gols2": 1
         },
         {
           "jogo": 9,
-          "equipe1": "ATHLETIC BILBAO",
-          "gols1": 1,
-          "equipe2": "REAL MADRID",
-          "gols2": 1
+          "equipe1": "REAL BETIS",
+          "gols1": 0,
+          "equipe2": "COMO",
+          "gols2": 0
         },
         {
           "jogo": 10,
-          "equipe1": "TOTTENHAM",
-          "gols1": 1,
-          "equipe2": "ARSENAL",
-          "gols2": 1
+          "equipe1": "ARSENAL",
+          "gols1": 2,
+          "equipe2": "REAL MADRID",
+          "gols2": 4
         },
         {
           "jogo": 11,
-          "equipe1": "JUVENTUS",
-          "gols1": 4,
-          "equipe2": "UDINESE",
-          "gols2": 0
+          "equipe1": "DORTMUND",
+          "gols1": 2,
+          "equipe2": "INTER DE MILAO",
+          "gols2": 1
         },
         {
           "jogo": 12,
-          "equipe1": "GETAFE",
-          "gols1": 0,
-          "equipe2": "VALENCIA CLUB",
-          "gols2": 3
+          "equipe1": "LASK",
+          "gols1": 2,
+          "equipe2": "FENERBAHÇE SPOR K",
+          "gols2": 2
         },
         {
           "jogo": 13,
-          "equipe1": "MILAN",
+          "equipe1": "LIVERPOOL",
           "gols1": 1,
-          "equipe2": "PARMA",
-          "gols2": 0
+          "equipe2": "FC PORTO",
+          "gols2": 2
         },
         {
           "jogo": 14,
-          "equipe1": "ATLETICO MADRID",
-          "gols1": 5,
-          "equipe2": "REAL BETIS",
-          "gols2": 6
+          "equipe1": "PSV EINDHOVEN",
+          "gols1": 1,
+          "equipe2": "ATLETICO MADRID",
+          "gols2": 1
         }
       ],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 2523308,
+      "valor_arrecadado": 1685832,
       "proximo_concurso": null,
-      "data_proximo_concurso": "21/12/2026",
-      "valor_estimado_proximo_concurso": 1200000
+      "data_proximo_concurso": "28/12/2026",
+      "valor_estimado_proximo_concurso": 2000000
     },
     {
       "modalidade": "Dia de Sorte",
       "endpoint": "diadesorte",
-      "concurso": 1368,
-      "data": "09/12/2026",
+      "concurso": 1369,
+      "data": "10/12/2026",
       "dezenas": [
-        "17",
-        "04",
-        "29",
-        "30",
-        "27",
-        "31",
-        "02"
+        "11",
+        "10",
+        "06",
+        "23",
+        "05",
+        "18",
+        "04"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
-      "mes_sorte": "Maio",
+      "mes_sorte": "Março",
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 1089092.5,
+      "valor_arrecadado": 1358527.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "10/12/2026",
-      "valor_estimado_proximo_concurso": 450000
+      "data_proximo_concurso": "11/12/2026",
+      "valor_estimado_proximo_concurso": 700000
     },
     {
       "modalidade": "Super Sete",
