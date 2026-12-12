@@ -1,8 +1,285 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "11/12/2026 06:27",
-  "quantidade": 9,
+  "atualizado_em": "11/12/2026 23:41",
+  "quantidade": 8,
   "boloes": [
+    {
+      "id": "01a264bb-c4be-7e3d-b3f7-35006539867e",
+      "modalidade": "Mega-Sena",
+      "concurso": 3098,
+      "premio_estimado": null,
+      "descricao": "8 números • 1 jogo",
+      "quantidade_jogos": 1,
+      "quantidade_numeros": 8,
+      "valor_cota": "R$ 32,40",
+      "disponibilidade": "3 de 7 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 7,
+        "disponiveis": 3,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 5,
+        "fisicas": 2,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 24,
+        "cota_com_tarifa": 32.4,
+        "tarifa_servico": 8.4,
+        "valor_bolao": 168,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 1,
+        "numeros": 8,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              2,
+              3,
+              8,
+              20,
+              38,
+              40,
+              50,
+              59
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a264bc-e75e-71a5-afd8-5c37e792fc6f",
+      "modalidade": "Mega-Sena",
+      "concurso": 3098,
+      "premio_estimado": null,
+      "descricao": "7 números • 8 jogos",
+      "quantidade_jogos": 8,
+      "quantidade_numeros": 7,
+      "valor_cota": "R$ 15,12",
+      "disponibilidade": "11 de 30 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 30,
+        "disponiveis": 11,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 20,
+        "fisicas": 10,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 11.2,
+        "cota_com_tarifa": 15.12,
+        "tarifa_servico": 3.92,
+        "valor_bolao": 336,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 8,
+        "numeros": 7,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              1,
+              4,
+              5,
+              10,
+              30,
+              44,
+              50
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              8,
+              10,
+              29,
+              33,
+              48,
+              49,
+              56
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              5,
+              10,
+              13,
+              18,
+              43,
+              57,
+              59
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              10,
+              23,
+              28,
+              29,
+              43,
+              49
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              4,
+              12,
+              23,
+              25,
+              32,
+              36,
+              39
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              14,
+              26,
+              29,
+              31,
+              35,
+              38,
+              39
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              20,
+              24,
+              26,
+              27,
+              31,
+              36,
+              39
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              3,
+              5,
+              11,
+              21,
+              42,
+              46,
+              50
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a264c0-3c7c-7174-a878-ebdda3fd4a66",
+      "modalidade": "Mega-Sena",
+      "concurso": 3098,
+      "premio_estimado": null,
+      "descricao": "7 números • 3 jogos",
+      "quantidade_jogos": 3,
+      "quantidade_numeros": 7,
+      "valor_cota": "R$ 18,89",
+      "disponibilidade": "5 de 9 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 9,
+        "disponiveis": 5,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 8,
+        "fisicas": 1,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 14,
+        "cota_com_tarifa": 18.89,
+        "tarifa_servico": 4.89,
+        "valor_bolao": 126,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 3,
+        "numeros": 7,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              9,
+              19,
+              29,
+              30,
+              31,
+              49,
+              60
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              4,
+              6,
+              10,
+              12,
+              17,
+              30,
+              53
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              3,
+              15,
+              41,
+              51,
+              53,
+              55,
+              56
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
       "modalidade": "Mega-Sena",
@@ -12,7 +289,7 @@
       "quantidade_jogos": 1,
       "quantidade_numeros": 15,
       "valor_cota": "R$ 547,84",
-      "disponibilidade": "70 de 74 cotas disponíveis",
+      "disponibilidade": "69 de 74 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -22,7 +299,7 @@
       },
       "cotas": {
         "total": 74,
-        "disponiveis": 70,
+        "disponiveis": 69,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -76,7 +353,7 @@
       "quantidade_jogos": 1,
       "quantidade_numeros": 12,
       "valor_cota": "R$ 748,43",
-      "disponibilidade": "7 de 10 cotas disponíveis",
+      "disponibilidade": "6 de 10 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -86,7 +363,7 @@
       },
       "cotas": {
         "total": 10,
-        "disponiveis": 7,
+        "disponiveis": 6,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -579,419 +856,6 @@
               18,
               46,
               59
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a25fad-430c-7272-afc0-924312995e16",
-      "modalidade": "Dupla Sena",
-      "concurso": 3043,
-      "premio_estimado": null,
-      "descricao": "9 números • 1 jogo",
-      "quantidade_jogos": 1,
-      "quantidade_numeros": 9,
-      "valor_cota": "R$ 34,01",
-      "disponibilidade": "8 de 10 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 10,
-        "disponiveis": 8,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 8,
-        "fisicas": 2,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 25.2,
-        "cota_com_tarifa": 34.01,
-        "tarifa_servico": 8.81,
-        "valor_bolao": 252,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 1,
-        "numeros": 9,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              6,
-              12,
-              14,
-              18,
-              29,
-              38,
-              39,
-              46,
-              47
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a25f94-1aa9-7178-b3e3-56b971343738",
-      "modalidade": "Super Sete",
-      "concurso": 933,
-      "premio_estimado": null,
-      "descricao": "11 números • 3 jogos",
-      "quantidade_jogos": 3,
-      "quantidade_numeros": 11,
-      "valor_cota": "R$ 10,22",
-      "disponibilidade": "2 de 19 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 19,
-        "disponiveis": 2,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 9,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 7.57,
-        "cota_com_tarifa": 10.22,
-        "tarifa_servico": 2.65,
-        "valor_bolao": 143.83,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 3,
-        "numeros": 11,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              [
-                1
-              ],
-              [
-                2,
-                4
-              ],
-              [
-                2,
-                7
-              ],
-              [
-                3,
-                6
-              ],
-              [
-                4
-              ],
-              [
-                0,
-                9
-              ],
-              [
-                2
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                2,
-                8
-              ],
-              [
-                1,
-                4
-              ],
-              [
-                2,
-                9
-              ],
-              [
-                3
-              ],
-              [
-                9
-              ],
-              [
-                0,
-                1
-              ],
-              [
-                3
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                0,
-                9
-              ],
-              [
-                4
-              ],
-              [
-                0,
-                5
-              ],
-              [
-                6,
-                7
-              ],
-              [
-                4
-              ],
-              [
-                1,
-                5
-              ],
-              [
-                5
-              ]
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a25f99-a862-7360-af9a-bdc6d37531ca",
-      "modalidade": "+Milionária",
-      "concurso": 415,
-      "premio_estimado": null,
-      "descricao": "7 números • 3 jogos",
-      "quantidade_jogos": 3,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 18,89",
-      "disponibilidade": "4 de 9 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 9,
-        "disponiveis": 4,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 7,
-        "fisicas": 2,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 14,
-        "cota_com_tarifa": 18.89,
-        "tarifa_servico": 4.89,
-        "valor_bolao": 126,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 3,
-        "numeros": 7,
-        "trevos": 2,
-        "jogos": [
-          {
-            "trevos": [
-              1,
-              3
-            ],
-            "dezenas": [
-              4,
-              13,
-              17,
-              20,
-              31,
-              40,
-              49
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              5,
-              6
-            ],
-            "dezenas": [
-              5,
-              6,
-              18,
-              20,
-              28,
-              43,
-              48
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              6
-            ],
-            "dezenas": [
-              8,
-              15,
-              16,
-              24,
-              33,
-              37,
-              44
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a25f9c-3b20-7e83-ba45-b74a6c1d17bc",
-      "modalidade": "+Milionária",
-      "concurso": 415,
-      "premio_estimado": null,
-      "descricao": "6 números • 5 jogos",
-      "quantidade_jogos": 5,
-      "quantidade_numeros": 6,
-      "valor_cota": "R$ 10,12",
-      "disponibilidade": "6 de 24 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 24,
-        "disponiveis": 6,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 14,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 7.5,
-        "cota_com_tarifa": 10.12,
-        "tarifa_servico": 2.62,
-        "valor_bolao": 180,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 5,
-        "numeros": 6,
-        "trevos": 4,
-        "jogos": [
-          {
-            "trevos": [
-              1,
-              3,
-              4,
-              6
-            ],
-            "dezenas": [
-              3,
-              9,
-              17,
-              22,
-              31,
-              42
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              2,
-              3,
-              6
-            ],
-            "dezenas": [
-              3,
-              13,
-              15,
-              30,
-              39,
-              45
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              2,
-              4,
-              5
-            ],
-            "dezenas": [
-              6,
-              7,
-              8,
-              18,
-              22,
-              37
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              2,
-              4,
-              6
-            ],
-            "dezenas": [
-              17,
-              20,
-              24,
-              26,
-              32,
-              42
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              2,
-              5,
-              6
-            ],
-            "dezenas": [
-              1,
-              23,
-              25,
-              42,
-              48,
-              49
             ],
             "indicadorSurpresinha": true
           }
