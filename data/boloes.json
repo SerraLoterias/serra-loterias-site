@@ -1,8 +1,285 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "14/12/2026 07:10",
-  "quantidade": 9,
+  "atualizado_em": "15/12/2026 04:41",
+  "quantidade": 10,
   "boloes": [
+    {
+      "id": "01a27424-6295-79d7-9c0d-3e71b38a6434",
+      "modalidade": "Mega-Sena",
+      "concurso": 3099,
+      "premio_estimado": null,
+      "descricao": "8 números • 1 jogo",
+      "quantidade_jogos": 1,
+      "quantidade_numeros": 8,
+      "valor_cota": "R$ 32,40",
+      "disponibilidade": "3 de 7 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 7,
+        "disponiveis": 3,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 5,
+        "fisicas": 2,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 24,
+        "cota_com_tarifa": 32.4,
+        "tarifa_servico": 8.4,
+        "valor_bolao": 168,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 1,
+        "numeros": 8,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              4,
+              7,
+              17,
+              23,
+              26,
+              29,
+              32,
+              39
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a27427-2eab-79d2-b3ef-6716a32c7a65",
+      "modalidade": "Mega-Sena",
+      "concurso": 3099,
+      "premio_estimado": null,
+      "descricao": "7 números • 3 jogos",
+      "quantidade_jogos": 3,
+      "quantidade_numeros": 7,
+      "valor_cota": "R$ 18,89",
+      "disponibilidade": "7 de 9 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 9,
+        "disponiveis": 7,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 8,
+        "fisicas": 1,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 14,
+        "cota_com_tarifa": 18.89,
+        "tarifa_servico": 4.89,
+        "valor_bolao": 126,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 3,
+        "numeros": 7,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              13,
+              25,
+              26,
+              36,
+              45,
+              46,
+              53
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              17,
+              19,
+              21,
+              26,
+              39,
+              58,
+              60
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              6,
+              11,
+              13,
+              25,
+              30,
+              42,
+              59
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "01a27426-5a17-77ca-9618-0a72986d2861",
+      "modalidade": "Mega-Sena",
+      "concurso": 3099,
+      "premio_estimado": null,
+      "descricao": "7 números • 8 jogos",
+      "quantidade_jogos": 8,
+      "quantidade_numeros": 7,
+      "valor_cota": "R$ 15,12",
+      "disponibilidade": "14 de 30 cotas disponíveis",
+      "finalizado": false,
+      "loterica": {
+        "nome": "Coringa loterias",
+        "codigo_ul": "18-020002-0",
+        "cidade": "Caxias Do Sul",
+        "uf": "RS"
+      },
+      "cotas": {
+        "total": 30,
+        "disponiveis": 14,
+        "reservadas": null,
+        "vendidas": null,
+        "baixadas": null,
+        "impressas": null,
+        "digitais": 20,
+        "fisicas": 10,
+        "perdidas": null,
+        "restantes": null
+      },
+      "valores": {
+        "cota_sem_tarifa": 11.2,
+        "cota_com_tarifa": 15.12,
+        "tarifa_servico": 3.92,
+        "valor_bolao": 336,
+        "valor_premio": null
+      },
+      "apostas": {
+        "quantidade": 8,
+        "numeros": 7,
+        "trevos": null,
+        "jogos": [
+          {
+            "dezenas": [
+              5,
+              16,
+              22,
+              30,
+              35,
+              37,
+              44
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              30,
+              32,
+              33,
+              34,
+              38,
+              44,
+              54
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              12,
+              18,
+              28,
+              34,
+              37,
+              54,
+              57
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              13,
+              37,
+              40,
+              47,
+              49,
+              57,
+              59
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              15,
+              30,
+              33,
+              47,
+              55,
+              56
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              9,
+              22,
+              28,
+              30,
+              33,
+              36,
+              55
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              9,
+              29,
+              40,
+              41,
+              48,
+              51,
+              54
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              5,
+              16,
+              17,
+              26,
+              45,
+              53,
+              59
+            ],
+            "indicadorSurpresinha": true
+          }
+        ]
+      }
+    },
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
       "modalidade": "Mega-Sena",
@@ -137,7 +414,7 @@
       "quantidade_jogos": 5,
       "quantidade_numeros": 10,
       "valor_cota": "R$ 170,10",
-      "disponibilidade": "12 de 50 cotas disponíveis",
+      "disponibilidade": "10 de 50 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -147,7 +424,7 @@
       },
       "cotas": {
         "total": 50,
-        "disponiveis": 12,
+        "disponiveis": 10,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -256,7 +533,7 @@
       "quantidade_jogos": 10,
       "quantidade_numeros": 8,
       "valor_cota": "R$ 45,36",
-      "disponibilidade": "18 de 50 cotas disponíveis",
+      "disponibilidade": "15 de 50 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -266,7 +543,7 @@
       },
       "cotas": {
         "total": 50,
-        "disponiveis": 18,
+        "disponiveis": 15,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -422,15 +699,15 @@
       }
     },
     {
-      "id": "01a250a3-f46f-7307-8bd7-a54d87283b22",
-      "modalidade": "Mega-Sena",
-      "concurso": 3100,
+      "id": "01a2742d-d7da-768b-889b-1ceb008340e6",
+      "modalidade": "TimeMania",
+      "concurso": 2481,
       "premio_estimado": null,
-      "descricao": "7 números • 10 jogos",
-      "quantidade_jogos": 10,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 28,35",
-      "disponibilidade": "4 de 20 cotas disponíveis",
+      "descricao": "10 números • 15 jogos",
+      "quantidade_jogos": 15,
+      "quantidade_numeros": 10,
+      "valor_cota": "R$ 14,17",
+      "disponibilidade": "2 de 5 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -439,51 +716,219 @@
         "uf": "RS"
       },
       "cotas": {
-        "total": 20,
-        "disponiveis": 4,
+        "total": 5,
+        "disponiveis": 2,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
         "impressas": null,
-        "digitais": 19,
-        "fisicas": 1,
+        "digitais": 3,
+        "fisicas": 2,
         "perdidas": null,
         "restantes": null
       },
       "valores": {
-        "cota_sem_tarifa": 21,
-        "cota_com_tarifa": 28.35,
-        "tarifa_servico": 7.35,
-        "valor_bolao": 420,
+        "cota_sem_tarifa": 10.5,
+        "cota_com_tarifa": 14.17,
+        "tarifa_servico": 3.67,
+        "valor_bolao": 52.5,
         "valor_premio": null
       },
       "apostas": {
-        "quantidade": 10,
-        "numeros": 7,
+        "quantidade": 15,
+        "numeros": 10,
         "trevos": null,
         "jogos": [
           {
             "dezenas": [
-              4,
-              11,
-              14,
-              15,
+              19,
+              21,
+              26,
               27,
-              43,
-              54
+              41,
+              62,
+              69,
+              74,
+              77,
+              78
             ],
+            "timeDoCoracao": {
+              "uf": "SC",
+              "nome": "FIGUEIRENSE",
+              "numero": 23,
+              "nomeClass": "FIGUEIRENSESC",
+              "numeroPais": 0,
+              "descricaoCurta": "FIGUEIR",
+              "indicadorSelecao": false
+            },
             "indicadorSurpresinha": true
           },
           {
             "dezenas": [
+              3,
               7,
-              13,
-              21,
-              28,
-              31,
-              34,
-              57
+              17,
+              18,
+              20,
+              36,
+              43,
+              55,
+              73,
+              79
             ],
+            "timeDoCoracao": {
+              "uf": "BA",
+              "nome": "VITORIA",
+              "numero": 15,
+              "nomeClass": "VITORIABA",
+              "numeroPais": 0,
+              "descricaoCurta": "VITORIA",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              13,
+              19,
+              20,
+              23,
+              30,
+              33,
+              34,
+              35,
+              55,
+              56
+            ],
+            "timeDoCoracao": {
+              "uf": "SP",
+              "nome": "PALMEIRAS",
+              "numero": 1,
+              "nomeClass": "PALMEIRASSP",
+              "numeroPais": 0,
+              "descricaoCurta": "PALMEIR",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              2,
+              34,
+              45,
+              46,
+              54,
+              62,
+              66,
+              72,
+              75,
+              76
+            ],
+            "timeDoCoracao": {
+              "uf": "RS",
+              "nome": "BRASIL DE PELOTAS",
+              "numero": 232,
+              "nomeClass": "BRASILDEPELOTASRS",
+              "numeroPais": 0,
+              "descricaoCurta": "BRAS",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              2,
+              5,
+              6,
+              8,
+              33,
+              34,
+              36,
+              47,
+              54,
+              75
+            ],
+            "timeDoCoracao": {
+              "uf": "SP",
+              "nome": "FERROVIARIA",
+              "numero": 342,
+              "nomeClass": "FERROVIARIASP",
+              "numeroPais": 0,
+              "descricaoCurta": "FERROV",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              14,
+              24,
+              25,
+              26,
+              28,
+              44,
+              49,
+              51,
+              55,
+              70
+            ],
+            "timeDoCoracao": {
+              "uf": "PE",
+              "nome": "NAUTICO",
+              "numero": 16,
+              "nomeClass": "NAUTICOPE",
+              "numeroPais": 0,
+              "descricaoCurta": "NAUTICO",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              6,
+              8,
+              22,
+              35,
+              38,
+              51,
+              53,
+              66,
+              67,
+              68
+            ],
+            "timeDoCoracao": {
+              "uf": "RS",
+              "nome": "JUVENTUDE",
+              "numero": 28,
+              "nomeClass": "JUVENTUDERS",
+              "numeroPais": 0,
+              "descricaoCurta": "JUVENTU",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              2,
+              18,
+              19,
+              21,
+              25,
+              34,
+              39,
+              62,
+              68
+            ],
+            "timeDoCoracao": {
+              "uf": "GO",
+              "nome": "ANAPOLIS",
+              "numero": 353,
+              "nomeClass": "ANAPOLISGO",
+              "numeroPais": 0,
+              "descricaoCurta": "ANAPOLS",
+              "indicadorSelecao": false
+            },
             "indicadorSurpresinha": true
           },
           {
@@ -492,344 +937,166 @@
               13,
               19,
               23,
-              27,
-              38,
-              55
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              6,
-              13,
-              17,
-              23,
-              28,
-              36,
-              45
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              5,
-              7,
-              22,
               30,
+              35,
               39,
-              46,
-              53
+              42,
+              60,
+              72
             ],
+            "timeDoCoracao": {
+              "uf": "GO",
+              "nome": "VILA NOVA",
+              "numero": 53,
+              "nomeClass": "VILANOVAGO",
+              "numeroPais": 0,
+              "descricaoCurta": "V NOVA",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              6,
+              14,
+              16,
+              20,
+              33,
+              55,
+              57,
+              60,
+              68
+            ],
+            "timeDoCoracao": {
+              "uf": "PA",
+              "nome": "PAYSANDU",
+              "numero": 14,
+              "nomeClass": "PAYSANDUPA",
+              "numeroPais": 0,
+              "descricaoCurta": "PAYSAND",
+              "indicadorSelecao": false
+            },
             "indicadorSurpresinha": true
           },
           {
             "dezenas": [
               7,
-              10,
-              16,
-              34,
-              46,
-              47,
-              53
+              21,
+              25,
+              27,
+              36,
+              43,
+              55,
+              56,
+              63,
+              67
             ],
+            "timeDoCoracao": {
+              "uf": "RJ",
+              "nome": "NOVA IGUACU",
+              "numero": 150,
+              "nomeClass": "NOVAIGUACURJ",
+              "numeroPais": 0,
+              "descricaoCurta": "N IGUAC",
+              "indicadorSelecao": false
+            },
             "indicadorSurpresinha": true
           },
           {
             "dezenas": [
+              3,
               4,
+              27,
+              30,
+              44,
+              47,
+              71,
+              72,
+              73,
+              79
+            ],
+            "timeDoCoracao": {
+              "uf": "GO",
+              "nome": "ATLETICO",
+              "numero": 143,
+              "nomeClass": "ATLETICOGO",
+              "numeroPais": 0,
+              "descricaoCurta": "ATL GO",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              2,
+              34,
+              38,
+              39,
+              40,
+              49,
+              52,
+              53,
+              66,
+              80
+            ],
+            "timeDoCoracao": {
+              "uf": "SP",
+              "nome": "SANTOS",
+              "numero": 27,
+              "nomeClass": "SANTOSSP",
+              "numeroPais": 0,
+              "descricaoCurta": "SANTOS",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              11,
+              13,
+              33,
+              36,
+              42,
+              49,
+              53,
+              60,
+              64
+            ],
+            "timeDoCoracao": {
+              "uf": "RO",
+              "nome": "PORTO VELHO",
+              "numero": 398,
+              "nomeClass": "PORTOVELHORO",
+              "numeroPais": 0,
+              "descricaoCurta": "P VELHO",
+              "indicadorSelecao": false
+            },
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              3,
               9,
-              20,
-              23,
-              31,
-              35,
+              10,
+              18,
+              25,
+              28,
+              32,
+              43,
+              49,
               56
             ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              10,
-              13,
-              18,
-              33,
-              34,
-              39,
-              45
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              2,
-              13,
-              15,
-              33,
-              37,
-              59
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              2,
-              5,
-              7,
-              15,
-              18,
-              46,
-              59
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a269e5-74f0-7ab8-bc11-80eee52e9836",
-      "modalidade": "Dupla Sena",
-      "concurso": 3044,
-      "premio_estimado": null,
-      "descricao": "7 números • 6 jogos",
-      "quantidade_jogos": 6,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 10,00",
-      "disponibilidade": "6 de 17 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 17,
-        "disponiveis": 6,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 7,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 7.41,
-        "cota_com_tarifa": 10,
-        "tarifa_servico": 2.59,
-        "valor_bolao": 125.97,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 6,
-        "numeros": 7,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              24,
-              25,
-              28,
-              31,
-              41,
-              45,
-              47
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              5,
-              14,
-              18,
-              22,
-              27,
-              46,
-              48
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              14,
-              22,
-              24,
-              25,
-              33,
-              44,
-              47
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              5,
-              6,
-              17,
-              18,
-              28,
-              35,
-              36
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              2,
-              9,
-              22,
-              26,
-              28,
-              42,
-              49
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              4,
-              6,
-              9,
-              24,
-              27,
-              33
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a269e2-b55f-7def-90fa-69adbc918b9d",
-      "modalidade": "Super Sete",
-      "concurso": 934,
-      "premio_estimado": null,
-      "descricao": "11 números • 3 jogos",
-      "quantidade_jogos": 3,
-      "quantidade_numeros": 11,
-      "valor_cota": "R$ 10,22",
-      "disponibilidade": "8 de 19 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 19,
-        "disponiveis": 8,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 9,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 7.57,
-        "cota_com_tarifa": 10.22,
-        "tarifa_servico": 2.65,
-        "valor_bolao": 143.83,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 3,
-        "numeros": 11,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              [
-                0,
-                3
-              ],
-              [
-                4
-              ],
-              [
-                1,
-                7
-              ],
-              [
-                3
-              ],
-              [
-                0
-              ],
-              [
-                0,
-                8
-              ],
-              [
-                6,
-                8
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                7
-              ],
-              [
-                4,
-                8
-              ],
-              [
-                3
-              ],
-              [
-                3,
-                7
-              ],
-              [
-                5,
-                9
-              ],
-              [
-                6
-              ],
-              [
-                3,
-                8
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                0
-              ],
-              [
-                2,
-                6
-              ],
-              [
-                8
-              ],
-              [
-                2
-              ],
-              [
-                6,
-                9
-              ],
-              [
-                1,
-                2
-              ],
-              [
-                4,
-                7
-              ]
-            ],
+            "timeDoCoracao": {
+              "uf": "CE",
+              "nome": "FERROVIARIO",
+              "numero": 145,
+              "nomeClass": "FERROVIARIOCE",
+              "numeroPais": 0,
+              "descricaoCurta": "FERROVI",
+              "indicadorSelecao": false
+            },
             "indicadorSurpresinha": true
           }
         ]
@@ -905,7 +1172,7 @@
       "quantidade_jogos": 10,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 18,90",
-      "disponibilidade": "20 de 30 cotas disponíveis",
+      "disponibilidade": "18 de 30 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -915,7 +1182,7 @@
       },
       "cotas": {
         "total": 30,
-        "disponiveis": 20,
+        "disponiveis": 18,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
