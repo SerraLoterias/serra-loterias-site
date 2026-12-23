@@ -1,7 +1,7 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "22/12/2026 19:29",
-  "quantidade": 13,
+  "atualizado_em": "22/12/2026 23:43",
+  "quantidade": 11,
   "boloes": [
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
@@ -890,158 +890,6 @@
       }
     },
     {
-      "id": "01a29d69-d755-7106-ac9a-084f74373576",
-      "modalidade": "Lotofácil",
-      "concurso": 3861,
-      "premio_estimado": null,
-      "descricao": "17 números • 1 jogo",
-      "quantidade_jogos": 1,
-      "quantidade_numeros": 17,
-      "valor_cota": "R$ 64,26",
-      "disponibilidade": "6 de 10 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 10,
-        "disponiveis": 6,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 8,
-        "fisicas": 2,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 47.6,
-        "cota_com_tarifa": 64.26,
-        "tarifa_servico": 16.66,
-        "valor_bolao": 476,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 1,
-        "numeros": 17,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              2,
-              3,
-              4,
-              6,
-              9,
-              10,
-              11,
-              12,
-              13,
-              14,
-              15,
-              17,
-              18,
-              19,
-              20,
-              21,
-              25
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a29d6b-c346-7cc0-ae28-9d3bbddbc126",
-      "modalidade": "Lotofácil",
-      "concurso": 3861,
-      "premio_estimado": null,
-      "descricao": "16 números • 2 jogos",
-      "quantidade_jogos": 2,
-      "quantidade_numeros": 16,
-      "valor_cota": "R$ 18,89",
-      "disponibilidade": "5 de 8 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 8,
-        "disponiveis": 5,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 7,
-        "fisicas": 1,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 14,
-        "cota_com_tarifa": 18.89,
-        "tarifa_servico": 4.89,
-        "valor_bolao": 112,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 2,
-        "numeros": 16,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              2,
-              4,
-              5,
-              7,
-              8,
-              9,
-              10,
-              11,
-              12,
-              14,
-              15,
-              16,
-              17,
-              20,
-              23,
-              24
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              2,
-              5,
-              6,
-              8,
-              9,
-              11,
-              12,
-              13,
-              14,
-              15,
-              17,
-              20,
-              21,
-              22,
-              24
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
       "id": "01a29d73-4802-71db-ab99-912c46c07d0b",
       "modalidade": "Dupla Sena",
       "concurso": 3048,
@@ -1166,7 +1014,7 @@
       "quantidade_jogos": 3,
       "quantidade_numeros": 11,
       "valor_cota": "R$ 10,22",
-      "disponibilidade": "9 de 19 cotas disponíveis",
+      "disponibilidade": "8 de 19 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1176,7 +1024,7 @@
       },
       "cotas": {
         "total": 19,
-        "disponiveis": 9,
+        "disponiveis": 8,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1361,7 +1209,7 @@
       "quantidade_jogos": 3,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 18,89",
-      "disponibilidade": "3 de 9 cotas disponíveis",
+      "disponibilidade": "2 de 9 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1371,7 +1219,7 @@
       },
       "cotas": {
         "total": 9,
-        "disponiveis": 3,
+        "disponiveis": 2,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
