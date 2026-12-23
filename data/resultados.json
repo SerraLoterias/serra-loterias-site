@@ -1,6 +1,6 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "22/12/2026 19:10",
+  "atualizado_em": "22/12/2026 23:35",
   "quantidade": 11,
   "resultados": [
     {
@@ -29,24 +29,24 @@
     {
       "modalidade": "Quina",
       "endpoint": "quina",
-      "concurso": 7192,
-      "data": "21/12/2026",
+      "concurso": 7193,
+      "data": "22/12/2026",
       "dezenas": [
-        "53",
-        "24",
-        "59",
-        "23",
-        "05"
+        "55",
+        "57",
+        "79",
+        "78",
+        "21"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
-      "acumulado": 1,
-      "valor_arrecadado": 7538172,
+      "acumulado": 0,
+      "valor_arrecadado": 8126586,
       "proximo_concurso": null,
-      "data_proximo_concurso": "22/12/2026",
-      "valor_estimado_proximo_concurso": 3000000
+      "data_proximo_concurso": "23/12/2026",
+      "valor_estimado_proximo_concurso": 600000
     },
     {
       "modalidade": "Mais Milionária",
@@ -77,34 +77,34 @@
     {
       "modalidade": "Lotofácil",
       "endpoint": "lotofacil",
-      "concurso": 3860,
-      "data": "21/12/2026",
+      "concurso": 3861,
+      "data": "22/12/2026",
       "dezenas": [
-        "22",
-        "12",
-        "20",
-        "02",
-        "16",
-        "03",
-        "05",
-        "19",
-        "25",
-        "07",
+        "15",
         "18",
-        "10",
+        "20",
+        "11",
+        "03",
         "17",
+        "08",
+        "12",
         "04",
+        "10",
+        "05",
+        "16",
+        "02",
+        "19",
         "09"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
-      "acumulado": 0,
-      "valor_arrecadado": 41104612.5,
+      "acumulado": 1,
+      "valor_arrecadado": 20904677.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "22/12/2026",
-      "valor_estimado_proximo_concurso": 2000000
+      "data_proximo_concurso": "23/12/2026",
+      "valor_estimado_proximo_concurso": 5000000
     },
     {
       "modalidade": "Lotomania",
@@ -146,26 +146,26 @@
     {
       "modalidade": "Timemania",
       "endpoint": "timemania",
-      "concurso": 2483,
-      "data": "19/12/2026",
+      "concurso": 2484,
+      "data": "22/12/2026",
       "dezenas": [
-        "47",
-        "31",
-        "48",
-        "43",
-        "38",
-        "60",
-        "61"
+        "08",
+        "28",
+        "54",
+        "32",
+        "55",
+        "53",
+        "36"
       ],
       "jogos_loteca": [],
-      "time_coracao": "VOLTA REDONDA /RJ",
+      "time_coracao": "BRASIL DE PELOTAS/RS",
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 1171418.5,
+      "valor_arrecadado": 1058837.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "22/12/2026",
-      "valor_estimado_proximo_concurso": 600000
+      "data_proximo_concurso": "24/12/2026",
+      "valor_estimado_proximo_concurso": 1200000
     },
     {
       "modalidade": "Dupla Sena",
@@ -326,26 +326,26 @@
     {
       "modalidade": "Dia de Sorte",
       "endpoint": "diadesorte",
-      "concurso": 1378,
-      "data": "21/12/2026",
+      "concurso": 1379,
+      "data": "22/12/2026",
       "dezenas": [
-        "14",
-        "13",
-        "03",
-        "27",
-        "15",
-        "18",
-        "29"
+        "26",
+        "08",
+        "12",
+        "29",
+        "19",
+        "21",
+        "14"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
-      "mes_sorte": "Novembro",
+      "mes_sorte": "Setembro",
       "trevos_sorteados": [],
       "acumulado": 1,
-      "valor_arrecadado": 1834455,
+      "valor_arrecadado": 2313142.5,
       "proximo_concurso": null,
-      "data_proximo_concurso": "22/12/2026",
-      "valor_estimado_proximo_concurso": 1200000
+      "data_proximo_concurso": "23/12/2026",
+      "valor_estimado_proximo_concurso": 1500000
     },
     {
       "modalidade": "Super Sete",
