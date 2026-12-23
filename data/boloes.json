@@ -1,7 +1,7 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "23/12/2026 13:30",
-  "quantidade": 13,
+  "atualizado_em": "23/12/2026 18:30",
+  "quantidade": 10,
   "boloes": [
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
@@ -422,7 +422,7 @@
       }
     },
     {
-      "id": "01a29f15-677a-7574-bb32-211103ba6dd6",
+      "id": "01a2a3fe-65b6-7312-8e5f-1734d1e0c893",
       "modalidade": "Mega-Sena",
       "concurso": 3100,
       "premio_estimado": null,
@@ -430,7 +430,7 @@
       "quantidade_jogos": 8,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 15,12",
-      "disponibilidade": "6 de 30 cotas disponíveis",
+      "disponibilidade": "15 de 30 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -440,13 +440,13 @@
       },
       "cotas": {
         "total": 30,
-        "disponiveis": 6,
+        "disponiveis": 15,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
         "impressas": null,
-        "digitais": 30,
-        "fisicas": 0,
+        "digitais": 28,
+        "fisicas": 2,
         "perdidas": null,
         "restantes": null
       },
@@ -464,99 +464,99 @@
         "jogos": [
           {
             "dezenas": [
-              9,
-              14,
-              23,
-              24,
-              37,
-              50,
-              60
-            ],
-            "indicadorSurpresinha": false
-          },
-          {
-            "dezenas": [
-              29,
-              36,
-              38,
-              42,
-              50,
-              57,
-              58
-            ],
-            "indicadorSurpresinha": false
-          },
-          {
-            "dezenas": [
               5,
-              12,
-              14,
-              42,
-              45,
-              47,
-              50
-            ],
-            "indicadorSurpresinha": false
-          },
-          {
-            "dezenas": [
-              2,
+              6,
               8,
               16,
-              21,
-              24,
               25,
-              32
+              30,
+              36
             ],
-            "indicadorSurpresinha": false
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              3,
+              5,
+              11,
+              18,
+              20,
+              43,
+              57
+            ],
+            "indicadorSurpresinha": true
           },
           {
             "dezenas": [
               2,
               13,
-              17,
-              18,
-              22,
-              45,
-              58
+              16,
+              19,
+              32,
+              48,
+              50
             ],
-            "indicadorSurpresinha": false
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              4,
+              7,
+              31,
+              40,
+              47,
+              48,
+              49
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              4,
+              11,
+              17,
+              26,
+              43,
+              45,
+              59
+            ],
+            "indicadorSurpresinha": true
           },
           {
             "dezenas": [
               1,
-              7,
-              19,
-              32,
-              33,
-              34,
-              45
+              8,
+              10,
+              44,
+              45,
+              51,
+              58
             ],
-            "indicadorSurpresinha": false
+            "indicadorSurpresinha": true
           },
           {
             "dezenas": [
-              17,
-              19,
-              32,
-              37,
-              50,
-              52,
+              1,
+              11,
+              14,
+              22,
+              33,
+              36,
+              37
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "dezenas": [
+              1,
+              4,
+              29,
+              35,
+              40,
+              55,
               56
             ],
-            "indicadorSurpresinha": false
-          },
-          {
-            "dezenas": [
-              2,
-              6,
-              10,
-              14,
-              16,
-              32,
-              49
-            ],
-            "indicadorSurpresinha": false
+            "indicadorSurpresinha": true
           }
         ]
       }
@@ -570,7 +570,7 @@
       "quantidade_jogos": 10,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 28,35",
-      "disponibilidade": "8 de 20 cotas disponíveis",
+      "disponibilidade": "4 de 20 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -580,7 +580,7 @@
       },
       "cotas": {
         "total": 20,
-        "disponiveis": 8,
+        "disponiveis": 4,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -726,170 +726,6 @@
       }
     },
     {
-      "id": "01a27fd0-90b4-74dd-bfde-fc1a7eeb5668",
-      "modalidade": "Mega-Sena",
-      "concurso": 3100,
-      "premio_estimado": null,
-      "descricao": "7 números • 10 jogos",
-      "quantidade_jogos": 10,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 28,35",
-      "disponibilidade": "1 de 20 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 20,
-        "disponiveis": 1,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 20,
-        "fisicas": 0,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 21,
-        "cota_com_tarifa": 28.35,
-        "tarifa_servico": 7.35,
-        "valor_bolao": 420,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 10,
-        "numeros": 7,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              7,
-              11,
-              20,
-              31,
-              39,
-              42,
-              46
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              9,
-              11,
-              16,
-              21,
-              25,
-              38,
-              44
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              16,
-              20,
-              30,
-              32,
-              44,
-              45,
-              49
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              24,
-              26,
-              32,
-              34,
-              42,
-              44,
-              52
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              2,
-              4,
-              8,
-              30,
-              34,
-              50
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              5,
-              14,
-              26,
-              28,
-              38,
-              58
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              14,
-              17,
-              23,
-              46,
-              49,
-              50,
-              59
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              2,
-              3,
-              6,
-              22,
-              35,
-              57,
-              60
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              4,
-              7,
-              10,
-              29,
-              41,
-              45,
-              59
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              8,
-              10,
-              32,
-              33,
-              52,
-              57,
-              60
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
       "id": "01a2a287-74b2-7cf5-a874-f7d8446b6c1b",
       "modalidade": "Lotofácil",
       "concurso": 3862,
@@ -898,7 +734,7 @@
       "quantidade_jogos": 1,
       "quantidade_numeros": 17,
       "valor_cota": "R$ 64,26",
-      "disponibilidade": "6 de 10 cotas disponíveis",
+      "disponibilidade": "4 de 10 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -908,7 +744,7 @@
       },
       "cotas": {
         "total": 10,
-        "disponiveis": 6,
+        "disponiveis": 4,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -956,155 +792,6 @@
       }
     },
     {
-      "id": "01a2a287-7e43-7553-9e75-e2d2f6df6c52",
-      "modalidade": "Lotofácil",
-      "concurso": 3862,
-      "premio_estimado": null,
-      "descricao": "16 números • 5 jogos",
-      "quantidade_jogos": 5,
-      "quantidade_numeros": 16,
-      "valor_cota": "R$ 15,12",
-      "disponibilidade": "10 de 25 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 25,
-        "disponiveis": 10,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 15,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 11.2,
-        "cota_com_tarifa": 15.12,
-        "tarifa_servico": 3.92,
-        "valor_bolao": 280,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 5,
-        "numeros": 16,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              1,
-              2,
-              3,
-              5,
-              7,
-              8,
-              10,
-              12,
-              13,
-              16,
-              17,
-              18,
-              20,
-              22,
-              23,
-              24
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              2,
-              4,
-              5,
-              7,
-              9,
-              10,
-              13,
-              14,
-              15,
-              17,
-              19,
-              20,
-              21,
-              24,
-              25
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              9,
-              10,
-              12,
-              13,
-              14,
-              18,
-              19,
-              20,
-              22,
-              24
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              2,
-              3,
-              4,
-              5,
-              7,
-              8,
-              9,
-              10,
-              11,
-              14,
-              17,
-              19,
-              21,
-              22,
-              23,
-              24
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              2,
-              3,
-              4,
-              5,
-              7,
-              8,
-              10,
-              13,
-              15,
-              16,
-              18,
-              20,
-              21,
-              22,
-              23,
-              25
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
       "id": "01a2a2c0-ac9c-710a-a6aa-80e19ea0d2cb",
       "modalidade": "Lotofácil",
       "concurso": 3862,
@@ -1113,7 +800,7 @@
       "quantidade_jogos": 2,
       "quantidade_numeros": 16,
       "valor_cota": "R$ 18,89",
-      "disponibilidade": "6 de 8 cotas disponíveis",
+      "disponibilidade": "3 de 8 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1123,7 +810,7 @@
       },
       "cotas": {
         "total": 8,
-        "disponiveis": 6,
+        "disponiveis": 3,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1191,140 +878,6 @@
       }
     },
     {
-      "id": "01a29d6c-d9d5-79ce-92c3-919fc27922f0",
-      "modalidade": "Super Sete",
-      "concurso": 938,
-      "premio_estimado": null,
-      "descricao": "11 números • 3 jogos",
-      "quantidade_jogos": 3,
-      "quantidade_numeros": 11,
-      "valor_cota": "R$ 10,22",
-      "disponibilidade": "1 de 19 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 19,
-        "disponiveis": 1,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 9,
-        "fisicas": 10,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 7.57,
-        "cota_com_tarifa": 10.22,
-        "tarifa_servico": 2.65,
-        "valor_bolao": 143.83,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 3,
-        "numeros": 11,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              [
-                8
-              ],
-              [
-                9
-              ],
-              [
-                5,
-                7
-              ],
-              [
-                2,
-                9
-              ],
-              [
-                2
-              ],
-              [
-                1,
-                9
-              ],
-              [
-                2,
-                8
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                6,
-                7
-              ],
-              [
-                3
-              ],
-              [
-                1,
-                4
-              ],
-              [
-                8
-              ],
-              [
-                1,
-                4
-              ],
-              [
-                1,
-                6
-              ],
-              [
-                0
-              ]
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              [
-                4
-              ],
-              [
-                1,
-                7
-              ],
-              [
-                0
-              ],
-              [
-                4,
-                6
-              ],
-              [
-                0,
-                7
-              ],
-              [
-                8
-              ],
-              [
-                3,
-                7
-              ]
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
       "id": "01a28e02-dbd9-7283-a20d-475e7ae2cdc8",
       "modalidade": "+Milionária",
       "concurso": 418,
@@ -1333,7 +886,7 @@
       "quantidade_jogos": 1,
       "quantidade_numeros": 8,
       "valor_cota": "R$ 32,40",
-      "disponibilidade": "1 de 7 cotas disponíveis",
+      "disponibilidade": "0 de 7 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1343,7 +896,7 @@
       },
       "cotas": {
         "total": 7,
-        "disponiveis": 1,
+        "disponiveis": 0,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1386,7 +939,7 @@
       }
     },
     {
-      "id": "01a28e02-fa6b-72e1-8b0f-acaecf11b76e",
+      "id": "01a2a3d9-6b80-7b7c-a9f1-c244a399e48a",
       "modalidade": "+Milionária",
       "concurso": 418,
       "premio_estimado": null,
@@ -1394,7 +947,7 @@
       "quantidade_jogos": 3,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 18,89",
-      "disponibilidade": "1 de 9 cotas disponíveis",
+      "disponibilidade": "4 de 9 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1404,7 +957,7 @@
       },
       "cotas": {
         "total": 9,
-        "disponiveis": 1,
+        "disponiveis": 4,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1428,49 +981,49 @@
         "jogos": [
           {
             "trevos": [
-              2,
-              3
+              1,
+              6
             ],
             "dezenas": [
-              7,
+              9,
               11,
-              13,
-              15,
-              24,
-              29,
-              49
+              12,
+              19,
+              25,
+              27,
+              28
+            ],
+            "indicadorSurpresinha": true
+          },
+          {
+            "trevos": [
+              3,
+              6
+            ],
+            "dezenas": [
+              16,
+              17,
+              23,
+              25,
+              27,
+              35,
+              45
             ],
             "indicadorSurpresinha": true
           },
           {
             "trevos": [
               1,
-              6
+              2
             ],
             "dezenas": [
-              4,
+              1,
+              3,
               5,
-              6,
-              19,
-              22,
-              33,
-              41
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              4,
-              6
-            ],
-            "dezenas": [
-              5,
-              6,
-              9,
-              34,
-              39,
-              40,
-              45
+              8,
+              26,
+              45,
+              47
             ],
             "indicadorSurpresinha": true
           }
