@@ -1,6 +1,6 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "26/12/2026 23:54",
+  "atualizado_em": "27/12/2026 06:37",
   "quantidade": 10,
   "boloes": [
     {
@@ -475,7 +475,7 @@
       "quantidade_jogos": 8,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 15,12",
-      "disponibilidade": "13 de 30 cotas disponíveis",
+      "disponibilidade": "12 de 30 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -485,7 +485,7 @@
       },
       "cotas": {
         "total": 30,
-        "disponiveis": 13,
+        "disponiveis": 12,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1223,7 +1223,7 @@
       "quantidade_jogos": 3,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 18,89",
-      "disponibilidade": "1 de 9 cotas disponíveis",
+      "disponibilidade": "0 de 9 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -1233,7 +1233,7 @@
       },
       "cotas": {
         "total": 9,
-        "disponiveis": 1,
+        "disponiveis": 0,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
