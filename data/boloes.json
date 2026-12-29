@@ -1,7 +1,7 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "28/12/2026 22:21",
-  "quantidade": 7,
+  "atualizado_em": "29/12/2026 05:32",
+  "quantidade": 6,
   "boloes": [
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
@@ -137,7 +137,7 @@
       "quantidade_jogos": 10,
       "quantidade_numeros": 8,
       "valor_cota": "R$ 45,36",
-      "disponibilidade": "12 de 50 cotas disponíveis",
+      "disponibilidade": "11 de 50 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -147,7 +147,7 @@
       },
       "cotas": {
         "total": 50,
-        "disponiveis": 12,
+        "disponiveis": 11,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -639,7 +639,7 @@
       "quantidade_jogos": 8,
       "quantidade_numeros": 7,
       "valor_cota": "R$ 15,12",
-      "disponibilidade": "11 de 30 cotas disponíveis",
+      "disponibilidade": "10 de 30 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -649,7 +649,7 @@
       },
       "cotas": {
         "total": 30,
-        "disponiveis": 11,
+        "disponiveis": 10,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -764,98 +764,6 @@
               38,
               44,
               58
-            ],
-            "indicadorSurpresinha": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a2bc5f-8aca-7102-a36d-482f2fc17f85",
-      "modalidade": "+Milionária",
-      "concurso": 420,
-      "premio_estimado": null,
-      "descricao": "7 números • 3 jogos",
-      "quantidade_jogos": 3,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 18,89",
-      "disponibilidade": "0 de 9 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 9,
-        "disponiveis": 0,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 5,
-        "fisicas": 4,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 14,
-        "cota_com_tarifa": 18.89,
-        "tarifa_servico": 4.89,
-        "valor_bolao": 126,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 3,
-        "numeros": 7,
-        "trevos": 2,
-        "jogos": [
-          {
-            "trevos": [
-              3,
-              6
-            ],
-            "dezenas": [
-              6,
-              18,
-              31,
-              36,
-              42,
-              46,
-              47
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              4,
-              5
-            ],
-            "dezenas": [
-              22,
-              24,
-              26,
-              32,
-              42,
-              47,
-              49
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "trevos": [
-              1,
-              6
-            ],
-            "dezenas": [
-              9,
-              10,
-              13,
-              31,
-              34,
-              47,
-              49
             ],
             "indicadorSurpresinha": true
           }
