@@ -1,7 +1,7 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "31/12/2026 20:47",
-  "quantidade": 10,
+  "atualizado_em": "01/01/2027 01:05",
+  "quantidade": 9,
   "boloes": [
     {
       "id": "01a1a102-635c-702c-abee-55d1bd92d0fb",
@@ -12,7 +12,7 @@
       "quantidade_jogos": 1,
       "quantidade_numeros": 15,
       "valor_cota": "R$ 547,84",
-      "disponibilidade": "54 de 74 cotas disponíveis",
+      "disponibilidade": "44 de 74 cotas disponíveis",
       "finalizado": false,
       "loterica": {
         "nome": "Coringa loterias",
@@ -22,7 +22,7 @@
       },
       "cotas": {
         "total": 74,
-        "disponiveis": 54,
+        "disponiveis": 44,
         "reservadas": null,
         "vendidas": null,
         "baixadas": null,
@@ -1057,146 +1057,6 @@
               59
             ],
             "indicadorSurpresinha": false
-          }
-        ]
-      }
-    },
-    {
-      "id": "01a2cc86-7771-75a9-a732-5e539027a2de",
-      "modalidade": "Mega-Sena",
-      "concurso": 3100,
-      "premio_estimado": null,
-      "descricao": "7 números • 8 jogos",
-      "quantidade_jogos": 8,
-      "quantidade_numeros": 7,
-      "valor_cota": "R$ 15,12",
-      "disponibilidade": "0 de 30 cotas disponíveis",
-      "finalizado": false,
-      "loterica": {
-        "nome": "Coringa loterias",
-        "codigo_ul": "18-020002-0",
-        "cidade": "Caxias Do Sul",
-        "uf": "RS"
-      },
-      "cotas": {
-        "total": 30,
-        "disponiveis": 0,
-        "reservadas": null,
-        "vendidas": null,
-        "baixadas": null,
-        "impressas": null,
-        "digitais": 27,
-        "fisicas": 3,
-        "perdidas": null,
-        "restantes": null
-      },
-      "valores": {
-        "cota_sem_tarifa": 11.2,
-        "cota_com_tarifa": 15.12,
-        "tarifa_servico": 3.92,
-        "valor_bolao": 336,
-        "valor_premio": null
-      },
-      "apostas": {
-        "quantidade": 8,
-        "numeros": 7,
-        "trevos": null,
-        "jogos": [
-          {
-            "dezenas": [
-              1,
-              10,
-              22,
-              28,
-              45,
-              49,
-              53
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              3,
-              4,
-              14,
-              39,
-              41,
-              53,
-              54
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              3,
-              17,
-              22,
-              34,
-              41,
-              43,
-              48
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              7,
-              13,
-              14,
-              16,
-              17,
-              23,
-              28
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              6,
-              17,
-              18,
-              25,
-              34,
-              40,
-              57
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              3,
-              6,
-              10,
-              21,
-              38,
-              40,
-              44
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              1,
-              9,
-              10,
-              17,
-              30,
-              31,
-              58
-            ],
-            "indicadorSurpresinha": true
-          },
-          {
-            "dezenas": [
-              7,
-              12,
-              18,
-              19,
-              31,
-              37,
-              59
-            ],
-            "indicadorSurpresinha": true
           }
         ]
       }
