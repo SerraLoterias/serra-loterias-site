@@ -1,30 +1,30 @@
 {
   "fonte": "ConectaLot API",
-  "atualizado_em": "01/01/2027 08:26",
+  "atualizado_em": "01/01/2027 17:03",
   "quantidade": 11,
   "resultados": [
     {
       "modalidade": "Mega-Sena",
       "endpoint": "megasena",
-      "concurso": 3099,
-      "data": "15/12/2026",
+      "concurso": 3100,
+      "data": "01/01/2027",
       "dezenas": [
-        "28",
-        "33",
-        "43",
-        "57",
-        "51",
-        "30"
+        "49",
+        "35",
+        "54",
+        "59",
+        "15",
+        "05"
       ],
       "jogos_loteca": [],
       "time_coracao": null,
       "mes_sorte": null,
       "trevos_sorteados": [],
       "acumulado": 0,
-      "valor_arrecadado": 35925480,
+      "valor_arrecadado": 2559723666,
       "proximo_concurso": null,
-      "data_proximo_concurso": "01/01/2027",
-      "valor_estimado_proximo_concurso": 1000000000
+      "data_proximo_concurso": "05/01/2027",
+      "valor_estimado_proximo_concurso": 3500000
     },
     {
       "modalidade": "Quina",
